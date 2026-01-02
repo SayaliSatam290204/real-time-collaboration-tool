@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Real-time collaboration tool for text editing and whiteboard drawing. Work together seamlessly with WebSocket-powered synchronization." />
+    <meta name="keywords" content="collaboration, editor, whiteboard, real-time, socket.io" />
+    <meta name="author" content="Codtech Internship" />
+    <meta name="theme-color" content="#667eea" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="apple-touch-icon" href="/vite.svg" />
+    
+    <!-- Title -->
+    <title>Real-Time Collaboration Tool</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Real-Time Collaboration Tool" />
+    <meta property="og:description" content="Collaborate in real-time with text editing and whiteboard drawing." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Preconnect to API -->
+    <link rel="preconnect" href="http://localhost:5000" crossorigin />
+  </head>
+  <body>
+    <!-- Root element for React -->
+    <div id="root"></div>
+    
+    <!-- Main entry point -->
+    <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Error boundary fallback (if JS fails to load) -->
+    <noscript>
+      <div style="padding: 2rem; text-align: center; font-family: sans-serif;">
+        <h1>JavaScript Required</h1>
+        <p>This application requires JavaScript to be enabled. Please enable JavaScript in your browser settings.</p>
+      </div>
+    </noscript>
+  </body>
+</html>

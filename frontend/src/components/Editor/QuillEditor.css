@@ -1,0 +1,203 @@
+/* Quill Editor Styles */
+.editor-container {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 500px;
+}
+
+.editor-container .ql-container {
+  flex: 1;
+  border: none;
+  font-size: 1rem;
+  overflow-y: auto;
+}
+
+.editor-container .ql-editor {
+  min-height: 400px;
+  max-height: 70vh;
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.editor-container .ql-editor.ql-blank::before {
+  color: #aaa;
+  font-style: italic;
+}
+
+.editor-container .ql-toolbar {
+  border: none;
+  border-bottom: 2px solid #f0f0f0;
+  background: linear-gradient(to right, #f9f9f9, #ffffff);
+  padding: 1rem;
+  flex-shrink: 0;
+}
+
+.editor-container .ql-toolbar.ql-snow {
+  background: linear-gradient(to right, #f9f9f9, #ffffff);
+}
+
+.editor-container .ql-toolbar.ql-snow .ql-stroke {
+  stroke: #667eea;
+}
+
+.editor-container .ql-toolbar.ql-snow .ql-fill,
+.editor-container .ql-toolbar.ql-snow .ql-stroke.ql-fill {
+  fill: #667eea;
+}
+
+.editor-container .ql-toolbar.ql-snow .ql-picker-label {
+  color: #333;
+  font-weight: 500;
+}
+
+.editor-container .ql-toolbar.ql-snow button:hover,
+.editor-container .ql-toolbar.ql-snow button.ql-active,
+.editor-container .ql-toolbar.ql-snow .ql-picker-label:hover,
+.editor-container .ql-toolbar.ql-snow .ql-picker-item:hover,
+.editor-container .ql-toolbar.ql-snow .ql-picker-item.ql-selected {
+  color: #764ba2;
+}
+
+.editor-container .ql-toolbar.ql-snow button.ql-active .ql-stroke {
+  stroke: #764ba2;
+}
+
+.editor-container .ql-toolbar.ql-snow button.ql-active .ql-fill {
+  fill: #764ba2;
+}
+
+/* Heading styles */
+.editor-container .ql-editor h1 {
+  font-size: 2rem;
+  margin: 1rem 0;
+  color: #333;
+}
+
+.editor-container .ql-editor h2 {
+  font-size: 1.5rem;
+  margin: 0.8rem 0;
+  color: #555;
+}
+
+.editor-container .ql-editor h3 {
+  font-size: 1.2rem;
+  margin: 0.6rem 0;
+  color: #666;
+}
+
+.editor-container .ql-editor strong {
+  font-weight: 600;
+  color: #333;
+}
+
+.editor-container .ql-editor em {
+  font-style: italic;
+  color: #555;
+}
+
+.editor-container .ql-editor a {
+  color: #667eea;
+  text-decoration: underline;
+}
+
+.editor-container .ql-editor a:hover {
+  color: #764ba2;
+}
+
+/* List styles */
+.editor-container .ql-editor ol,
+.editor-container .ql-editor ul {
+  padding-left: 1.5em;
+  margin: 0.5rem 0;
+}
+
+.editor-container .ql-editor li {
+  margin-bottom: 0.25rem;
+}
+
+/* Code block */
+.editor-container .ql-editor code {
+  background: #f5f5f5;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: #d63384;
+}
+
+.editor-container .ql-editor .ql-code-block {
+  background: #f5f5f5;
+  color: #333;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+/* Fallback Textarea */
+.editor-fallback {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex: 1;
+}
+
+.fallback-textarea {
+  flex: 1;
+  width: 100%;
+  border: none;
+  padding: 1.5rem;
+  font-family: 'Courier New', 'Courier', monospace;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  resize: none;
+  outline: none;
+}
+
+.fallback-textarea:focus {
+  box-shadow: inset 0 0 0 2px #667eea;
+}
+
+.fallback-textarea::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .editor-container {
+    min-height: 400px;
+  }
+
+  .editor-container .ql-editor {
+    min-height: 250px;
+    max-height: 60vh;
+    padding: 1rem;
+  }
+
+  .editor-container .ql-toolbar {
+    padding: 0.75rem;
+    overflow-x: auto;
+  }
+
+  .editor-container .ql-editor h1 {
+    font-size: 1.5rem;
+  }
+
+  .editor-container .ql-editor h2 {
+    font-size: 1.2rem;
+  }
+
+  .fallback-textarea {
+    padding: 1rem;
+    font-size: 0.95rem;
+  }
+}
