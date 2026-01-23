@@ -237,3 +237,16 @@ For issues, questions, or suggestions, please open an issue on GitHub.
 ---
 
 Built with ❤️ for real-time collaboration
+
+
+<img width="1918" height="1078" alt="Image" src="https://github.com/user-attachments/assets/5aa145bf-52be-4ea1-80c2-19ba70ac4f75" />
+
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/2b050c03-bcdb-448e-ad1d-6673da05117c" />
+
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/285c4e86-7fc2-4f62-be37-a6b58804436d" />
+
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/b700b1e9-a9d8-41a0-99f5-02391d8407ae" />
+
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/5d278791-8cd5-48aa-8eba-034147bbde8d" />
+
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/5b6bc51b-d72a-4f7a-b091-1d352a814e34" />
