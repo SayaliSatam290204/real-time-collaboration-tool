@@ -1,3 +1,17 @@
+#real-time-collaboration-tool
+
+*COMPANY*: CODTECH IT SOLUTIONS
+
+*NAME*: SAYALI SURYAKANT SATAM
+
+*INTERN ID*: CTIS1140
+
+*DOMAIN*: MERN STACK WEB DEVELOPEMENT
+
+*DURATION*: 6 Weeks
+
+*MENTOR*: NEELA SANTOSH
+
 # Real-Time Collaboration Tool
 
 A full-stack real-time collaboration platform supporting both **text editing** (Quill) and **whiteboard drawing** modes. Users create/join rooms, authenticate via JWT, and see live updates via WebSocket.
