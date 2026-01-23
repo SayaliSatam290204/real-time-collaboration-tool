@@ -1,3 +1,17 @@
+#real-time-collaboration-tool
+
+*COMPANY*: CODTECH IT SOLUTIONS
+
+*NAME*: SAYALI SURYAKANT SATAM
+
+*INTERN ID*: CTIS1140
+
+*DOMAIN*: MERN STACK WEB DEVELOPEMENT
+
+*DURATION*: 6 Weeks
+
+*MENTOR*: NEELA SANTOSH
+
 # Real-Time Collaboration Tool
 
 A full-stack real-time collaboration platform supporting both **text editing** (Quill) and **whiteboard drawing** modes. Users create/join rooms, authenticate via JWT, and see live updates via WebSocket. Built with Node.js/Express backend and React/Vite frontend.
@@ -335,32 +349,12 @@ Frontend runs on `http://localhost:5174`
 
 ## License
 
-MIT License – Free for personal and commercial use with attribution
+MIT License – Feel free to use this project for personal or commercial purposes.
 
-## Support & Contributing
+## Support
 
-For bugs, features, or questions:
-1. Check existing issues on GitHub
-2. Open new issue with detailed description
-3. Fork repository for contributions
-4. Follow existing code style
-5. Submit pull request with tests
-
-## Future Enhancements
-
-- User presence avatars
-- Comment/annotation system
-- Version history and rollback
-- Real-time voice chat integration
-- Rich media embedding
-- Export to PDF/Word
-- Mobile app with React Native
-- End-to-end encryption
-- Advanced permission system
-- Analytics dashboard
+For issues, questions, or suggestions, please open an issue on GitHub.
 
 ---
 
-**Built with ❤️ for seamless real-time collaboration**
-
-Last updated: January 2026
+Built with ❤️ for real-time collaboration
